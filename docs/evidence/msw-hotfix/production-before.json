@@ -1,0 +1,428 @@
+{
+  "url": "https://pirate-battle-olive.vercel.app/",
+  "steps": [
+    {
+      "phase": "fresh-before-demand",
+      "worker": {
+        "secure": true
+      }
+    },
+    {
+      "phase": "fresh-after-demand",
+      "worker": {
+        "controller": "https://pirate-battle-olive.vercel.app/mockServiceWorker.js",
+        "scope": "https://pirate-battle-olive.vercel.app/",
+        "active": "activated",
+        "secure": true
+      }
+    },
+    {
+      "phase": "same-page-stopped-worker",
+      "worker": {
+        "controller": "https://pirate-battle-olive.vercel.app/mockServiceWorker.js",
+        "scope": "https://pirate-battle-olive.vercel.app/",
+        "active": "activated",
+        "secure": true
+      }
+    },
+    {
+      "phase": "refresh-before-demand",
+      "worker": {
+        "controller": "https://pirate-battle-olive.vercel.app/mockServiceWorker.js",
+        "secure": true
+      }
+    }
+  ],
+  "responses": [
+    {
+      "phase": "fresh",
+      "name": "Ranking",
+      "status": 200,
+      "fromWorker": true,
+      "server": null,
+      "vercelError": null,
+      "contentType": "application/json",
+      "originCode": null
+    },
+    {
+      "phase": "same-page-after-worker-stop",
+      "name": "Match History",
+      "status": 404,
+      "fromWorker": false,
+      "server": "Vercel",
+      "vercelError": "NOT_FOUND",
+      "contentType": "application/json",
+      "originCode": null
+    },
+    {
+      "phase": "same-page-after-switch-to-success",
+      "name": "Ranking",
+      "status": 404,
+      "fromWorker": false,
+      "server": "Vercel",
+      "vercelError": "NOT_FOUND",
+      "contentType": "application/json",
+      "originCode": null
+    },
+    {
+      "phase": "same-context-after-refresh",
+      "name": "Match History",
+      "status": 200,
+      "fromWorker": true,
+      "server": null,
+      "vercelError": null,
+      "contentType": "application/json",
+      "originCode": null
+    }
+  ],
+  "workerEvents": [
+    [],
+    [
+      {
+        "status": "new",
+        "runningStatus": "stopped"
+      }
+    ],
+    [
+      {
+        "status": "new",
+        "runningStatus": "stopped"
+      }
+    ],
+    [
+      {
+        "status": "new",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "new",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "installing",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "installing",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "installed",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activating",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "stopping"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "stopped"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "starting"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ],
+    [
+      {
+        "status": "activated",
+        "runningStatus": "running"
+      }
+    ]
+  ],
+  "directEdge": {
+    "status": 404,
+    "server": "Vercel",
+    "vercelError": "NOT_FOUND",
+    "originCode": "NOT_FOUND"
+  },
+  "workerScript": {
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "cacheControl": "public, max-age=0, must-revalidate"
+  }
+}

@@ -23,6 +23,59 @@ async function finishMatch(page: Page) {
   return state.result
 }
 
+test('reactivates MSW after its process stops and retries a pending result once', async ({ context, page }) => {
+  const session = await context.newCDPSession(page)
+  const workers = new Map<string, { status: string; runningStatus: string; scriptURL: string }>()
+  session.on('ServiceWorker.workerVersionUpdated', ({ versions }) => {
+    for (const worker of versions) workers.set(worker.versionId, worker)
+  })
+  await session.send('ServiceWorker.enable')
+  async function stopWorker() {
+    const script = await page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)
+    const version = [...workers].find(([, worker]) => worker.scriptURL === script && worker.status === 'activated')
+    if (!version) throw new Error('MSW must be activated before its process stops')
+    const [versionId] = version
+    await session.send('ServiceWorker.stopWorker', { versionId })
+    await expect.poll(() => workers.get(versionId)?.runningStatus).toBe('stopped')
+    expect(await page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)).toBe(script)
+  }
+
+  try {
+    await openArena(page)
+    await expect((await tab(page, 'Ranking')).getByRole('table')).toBeVisible()
+    await stopWorker()
+    const historyRead = page.waitForResponse(response => new URL(response.url()).pathname === '/api/matches'
+      && response.request().method() === 'GET')
+    const history = await tab(page, 'Match History')
+    expect((await historyRead).status()).toBe(200)
+    expect((await historyRead).fromServiceWorker()).toBe(true)
+    await expect(history.getByText('No completed matches yet.')).toBeVisible()
+
+    await scenario(page, 'timeout-after-write')
+    await startBattle(page)
+    const pending = await finishMatch(page)
+    const dialog = matchDialog(page)
+    await expect(dialog.getByRole('alert')).toContainText('timed out')
+    await stopWorker()
+    const retry = page.waitForResponse(response => new URL(response.url()).pathname === '/api/matches'
+      && response.request().method() === 'POST')
+    await dialog.getByRole('button', { name: 'Retry registration' }).click()
+    const response = await retry
+    expect(response.status()).toBe(200)
+    expect(response.fromServiceWorker()).toBe(true)
+    expect(response.request().headers()['idempotency-key']).toBe(pending.matchId)
+    await expect(dialog.getByRole('status')).toHaveText('Match registered.')
+
+    await openArena(page)
+    const refreshed = await tab(page, 'Match History')
+    await expect(refreshed.locator(`[data-match-id="${pending.matchId}"]`)).toHaveCount(1)
+    await expect(refreshed.getByRole('row')).toHaveCount(2)
+    await expect(refreshed.getByRole('region', { name: 'Pending registrations' })).toHaveCount(0)
+  } finally {
+    await session.detach()
+  }
+})
+
 test('navigates accessible tabs, paginates, and keeps the latest out-of-order response', async ({ page }, testInfo) => {
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))

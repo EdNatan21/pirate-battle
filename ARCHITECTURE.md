@@ -50,7 +50,7 @@ Axios executes HTTP. TanStack Query manages reads, completion mutations, cache, 
 
 ## MSW and deployment
 
-The optimized build ships the same worker, handlers, fixtures and scenarios used in development. The first API operation lazily starts the worker. Gameplay startup is independent. Reset cancels old reads, clears mock confirmations and restores the Success fixtures while preserving pending work. Vite's base path prefixes worker registration, arena assets, Axios and the worker's handler paths. A dedicated HTTPS site uses the default `/` base. A project URL needs an explicit matching subpath build. [Release procedure](docs/RELEASE.md).
+The optimized build ships the same worker, handlers, fixtures and scenarios used in development. The first API operation lazily starts the worker. Each operation renews client activation and waits for the controlling worker to acknowledge it. This restores interception when the worker process has restarted while the page remains open. A shared handshake covers concurrent callers. Gameplay startup is independent. Reset cancels old reads, clears mock confirmations and restores the Success fixtures while preserving pending work. Vite's base path prefixes worker registration, arena assets, Axios and the worker's handler paths. A dedicated HTTPS site uses the default `/` base. A project URL needs an explicit matching subpath build. [Worker recovery evidence](docs/evidence/msw-hotfix.md) · [Release procedure](docs/RELEASE.md).
 
 ## Verification and limitations
 

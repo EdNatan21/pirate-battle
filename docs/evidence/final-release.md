@@ -1,5 +1,7 @@
 # Final release verification
 
+The [MSW worker recovery hotfix](msw-hotfix.md) follows this visual release and records the later records regression.
+
 The final release incorporates the approved alignment changes over `6cd60377f89156ba652eda418c41944d43dbb7de`. The project owner reviewed the changes manually. The review covered nine desktop and phone resolutions. [UI alignment findings](phase-08-6-2.md) · [Public demo](https://pirate-battle-olive.vercel.app/).
 
 ## Complete regression

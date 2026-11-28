@@ -8,6 +8,8 @@ Use Playwright with Chromium desktop and a mobile touch profile. Isolate localSt
 
 The records tests select faults through the UI and use shared MSW handlers. The browser worker stays enabled for those paths. Asset failure tests intercept the arena texture separately and exercise the normal retry. Successful browser paths check for unexpected console and page errors.
 
+The worker recovery case stops the Chromium worker process after MSW starts while leaving the page, registration and storage intact. It checks a fresh history read, an idempotent retry after an intentional post-write timeout, and one confirmed row after refresh. [Worker recovery evidence](evidence/msw-hotfix.md).
+
 ## E2E coverage
 
 Section 8 of the challenge brief defines these twelve scenarios.

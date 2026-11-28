@@ -1,5 +1,6 @@
 # Verification evidence
 
+- [MSW worker recovery hotfix](msw-hotfix.md) records the production 404 diagnosis and regression coverage.
 - [Final release verification](final-release.md) lists the full regression, build checksums, reviewed screenshots and the current [Playwright HTML report](final-release/evaluator-playwright-report.zip).
 - [Previous mobile release verification](phase-08-7.md) records physical phone acceptance, the full desktop and mobile regression, representative screenshots and the [downloadable Playwright HTML report](phase-08-7/evaluator-playwright-report.zip).
 - [Phase 08.4 public release validation](phase-08-4.md) records the previous production build comparison, clean GitHub clone, public Playwright flows and MSW recovery.
