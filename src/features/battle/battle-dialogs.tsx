@@ -31,8 +31,10 @@ function BattleDialog({ title, children, onCancel }: { title: string; children: 
         onCancel?.();
       }}
     >
-      <h2 id={titleId}>{title}</h2>
-      {children}
+      <div className="battle-dialog-content">
+        <h2 id={titleId}>{title}</h2>
+        {children}
+      </div>
     </dialog>
   );
 }

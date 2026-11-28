@@ -4,6 +4,8 @@
   font-family: system-ui, sans-serif;
   color-scheme: dark;
   --harbor-panel: url('../../reference/assets/png/retina/ui/menu/panel_menu.png');
+  --harbor-panel-slice: 80 64 fill;
+  --harbor-panel-gutter: clamp(12px, 2vw, 18px);
 }
 
 * {

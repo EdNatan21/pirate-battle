@@ -72,11 +72,11 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The suite writes its HTML report to `playwright-report/index.html` and retains traces on failure. It covers gameplay, reset and persistence, touch input, failure recovery and visual baselines. [Test and profiling commands](docs/TESTING.md) · [Evaluator evidence and HTML report](docs/evidence/README.md).
+The suite writes its HTML report to `playwright-report/index.html` and retains traces on failure. It covers gameplay, reset and persistence, touch input, failure recovery and visual baselines. [Test and profiling commands](docs/TESTING.md) · [Final regression and HTML report](docs/evidence/final-release.md).
 
 ## Performance and known limitations
 
-The 180-second Phase 07 desktop profile measures Pixi ticker callbacks and their intervals in headless Chromium. This historical reference predates the final mobile release. [Release profiling and scope](docs/evidence/phase-07.md#performance-revalidation).
+The 180-second Phase 07 desktop profile measures Pixi ticker callbacks and their intervals in headless Chromium. The measurements came from the optimized Phase 07 build before the first Git commit. Its bundle checksums identify the profiled revision. [Profiling and scope](docs/evidence/phase-07.md#performance-revalidation) · [Profiled build checksums](docs/evidence/phase-07/profile/bundle-sha256.txt).
 
 | Controlled benchmark reference | Ticker FPS | Mean interval | p95 interval |
 | --- | ---: | ---: | ---: |

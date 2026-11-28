@@ -33,20 +33,30 @@
 }
 
 .battle-button {
+  --battle-button-art: url('../../../reference/assets/png/default/ui/menu/button_secondary_normal.png');
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-width: 112px;
+  max-width: 100%;
   min-height: 46px;
-  border: 0;
+  border: solid transparent;
+  border-width: 9px 16px 10px;
+  /* The 256 × 88 button skins share the label rectangle in the atlas. */
+  border-image: var(--battle-button-art) 20 33 22 fill stretch;
   border-radius: 12px;
-  padding-inline: 15px;
+  padding: 3px 5px;
   color: #ffe9bb;
-  background: url('../../../reference/assets/png/default/ui/menu/button_secondary_normal.png') center / 100% 100% no-repeat;
+  background: transparent;
   font: 700 0.9rem/1.25 system-ui, sans-serif;
+  text-align: center;
+  overflow-wrap: anywhere;
   cursor: pointer;
 }
 
 .battle-button-primary {
   color: #332112;
-  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_normal.png');
+  --battle-button-art: url('../../../reference/assets/png/default/ui/menu/button_primary_normal.png');
 }
 
 .battle-button:hover:not(:disabled) {
@@ -54,12 +64,12 @@
 }
 
 .battle-button-primary:hover:not(:disabled) {
-  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_hover.png');
+  --battle-button-art: url('../../../reference/assets/png/default/ui/menu/button_primary_hover.png');
   filter: none;
 }
 
 .battle-button-primary:active:not(:disabled) {
-  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_pressed.png');
+  --battle-button-art: url('../../../reference/assets/png/default/ui/menu/button_primary_pressed.png');
 }
 
 .battle-button:active:not(:disabled) {
@@ -103,37 +113,45 @@
 }
 
 .battle-stat {
+  --hud-icon-size: clamp(12px, 3vw, 16px);
   display: grid;
-  grid-template-columns: 16px minmax(0, max-content);
+  grid-template:
+    "label label" auto
+    "icon value" auto / var(--hud-icon-size) minmax(0, max-content);
   justify-content: center;
   align-content: center;
-  gap: 0 clamp(3px, 0.7vw, 7px);
+  gap: 1px 4px;
   color: #ffefce;
-  background: url('../../../reference/assets/png/default/ui/hud/counter_panel.png') center / 100% 100% no-repeat;
+  border: solid transparent;
+  border-width: 7px 8px 8px;
+  border-image: url('../../../reference/assets/png/default/ui/hud/counter_panel.png') 14 17 fill stretch;
   min-width: 0;
   min-height: 45px;
-  padding-inline: 6px;
+  text-align: center;
+  overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
 }
 
 .battle-stat img {
+  grid-area: icon;
   align-self: center;
-  width: clamp(13px, 3vw, 17px);
-  grid-row: 1 / 3;
+  width: var(--hud-icon-size);
 }
 
 .battle-stat dt {
+  grid-area: label;
   font-weight: 650;
-  font-size: clamp(0.55rem, 1.65vw, 0.72rem);
+  font-size: clamp(0.56rem, 1.65vw, 0.7rem);
+  line-height: 1.05;
   color: #ecd6a9;
-  white-space: nowrap;
 }
 
 .battle-stat dd {
+  grid-area: value;
   margin: 0;
   font-weight: 800;
-  font-size: clamp(0.74rem, 2.1vw, 1.1rem);
-  white-space: nowrap;
+  font-size: clamp(0.74rem, 2.1vw, 1rem);
+  line-height: 1.05;
 }
 
 .battle-pause,
@@ -154,8 +172,10 @@
   cursor: pointer;
 }
 
-.battle-pause img {
-  width: 25px;
+.battle-pause img,
+.battle-control-icon img {
+  /* The round button atlas reserves the center half for the icon. */
+  width: 50%;
 }
 
 .battle-pause:disabled {
@@ -215,7 +235,6 @@
 }
 
 .battle-control-icon img {
-  width: 62%;
   pointer-events: none;
 }
 
@@ -273,13 +292,27 @@
   width: min(460px, calc(100% - 28px));
   max-height: calc(100svh - 24px);
   border: clamp(14px, 3vw, 22px) solid transparent;
-  border-image: var(--harbor-panel) 80 64 fill stretch;
-  padding: clamp(8px, 2vw, 17px);
+  border-image: var(--harbor-panel) var(--harbor-panel-slice) stretch;
+  padding: 0;
   color: #ffedca;
   background: #152936 padding-box;
   box-shadow: 0 18px 54px -12px #071317d9;
   text-align: center;
   color-scheme: dark;
+  overflow: hidden;
+}
+
+.battle-dialog[open] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.battle-dialog-content {
+  min-width: 0;
+  padding: var(--harbor-panel-gutter);
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
 }
 
 .battle-dialog::backdrop {
@@ -288,13 +321,14 @@
 
 .battle-dialog h2 {
   margin: 0 0 10px;
-  font: 700 clamp(1.55rem, 5vw, 2.25rem)/1 Georgia, serif;
+  font: 700 clamp(1.55rem, 5vw, 2.25rem)/1.1 Georgia, serif;
 }
 
 .battle-dialog p {
   margin: 0 0 14px;
   color: #e9d4ab;
   font-size: 0.9rem;
+  line-height: 1.35;
 }
 
 .battle-dialog-actions {
@@ -363,6 +397,7 @@
 
 .battle-result {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: clamp(12px, 6vw, 40px);
   margin: 12px 0;
@@ -403,14 +438,6 @@
 @media (max-width: 360px) {
   .battle-controls {
     grid-template-columns: 1fr;
-  }
-
-  .battle-stat {
-    grid-template-columns: minmax(0, max-content);
-  }
-
-  .battle-stat img {
-    display: none;
   }
 
   .battle :is(.arena-frame, .battle-hud, .battle-controls) {
@@ -458,6 +485,27 @@
 
   .battle-control kbd {
     display: none;
+  }
+
+  .battle-dialog-content {
+    --harbor-panel-gutter: 12px;
+  }
+
+  .battle-dialog h2 {
+    margin-bottom: 6px;
+    font-size: clamp(1.55rem, 7vh, 2rem);
+  }
+
+  .battle-dialog p {
+    margin-bottom: 8px;
+  }
+
+  .battle-options {
+    gap: 6px;
+  }
+
+  .battle-result {
+    margin-block: 8px;
   }
 }
 
@@ -517,15 +565,7 @@
   }
 
   .battle:not([data-phase='preview']) .battle-stat {
-    grid-template-columns: 12px minmax(0, max-content);
-    gap: 0 4px;
-    min-height: 44px;
-    padding-inline: 4px;
-  }
-
-  .battle:not([data-phase='preview']) .battle-stat img {
-    display: block;
-    width: 12px;
+    --hud-icon-size: 12px;
   }
 
   .battle[data-phase='playing'] .battle-controls {
@@ -596,7 +636,6 @@
     margin-inline: auto;
     inset-inline: var(--mobile-left) var(--mobile-right);
     inset-block: var(--mobile-top) var(--mobile-bottom);
-    overscroll-behavior: contain;
   }
 }
 

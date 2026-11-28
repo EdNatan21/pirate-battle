@@ -1,6 +1,6 @@
 # Testing and verification
 
-Run `npm run test:e2e` from the workspace with Chromium installed for Playwright. The suite covers arena loading, responsive layouts, combat, lifecycle, keyboard and touch, audio, network behavior and visual comparisons in desktop and emulated mobile Chromium. The development harness controls seed and active time while inputs go through the game controls. The Playwright Vite server has a separate dependency cache. [Final regression](evidence/phase-08-7.md) · [Phone layout verification](evidence/phase-08-5.md).
+Run `npm run test:e2e` from the workspace with Chromium installed for Playwright. The suite covers arena loading, responsive layouts, combat, lifecycle, keyboard and touch, audio, network behavior and visual comparisons in desktop and emulated mobile Chromium. The development harness controls seed and active time while inputs go through the game controls. The Playwright Vite server has a separate dependency cache. [Final regression](evidence/final-release.md) · [Phone layout verification](evidence/phase-08-5.md).
 
 ## Harness and isolation
 
@@ -42,7 +42,7 @@ Section 8 of the challenge brief defines these twelve scenarios.
 
 ## Visual regression
 
-The menu, a seeded arena and a registered result have baselines in `tests/visual/` for both Chromium profiles. They use Chromium 159 on Windows, a fixed device profile, CSS screenshot scale, seed 1, fixed simulation steps and the Success mock. Review diffs before updating a baseline. To update after an intended change, run `npm run test:e2e -- tests/e2e/visual.spec.ts --update-snapshots=changed`, then rerun the suite normally.
+The menu, a seeded arena, a registered result and the complete portrait and landscape phone combat views have baselines in `tests/visual/` for both Chromium profiles. They use Chromium 159 on Windows, a fixed device profile, CSS screenshot scale, seed 1, fixed simulation steps and the Success mock. Review diffs before updating a baseline. To update after an intended change, run `npm run test:e2e -- tests/e2e/visual.spec.ts --update-snapshots=changed`, then rerun the suite normally.
 
 ## Profiling
 

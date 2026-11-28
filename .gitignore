@@ -17,6 +17,7 @@ test-results/
 docs/evidence/**/*.zip
 !/docs/evidence/phase-07-2/evaluator-playwright-report.zip
 !/docs/evidence/phase-08-7/evaluator-playwright-report.zip
+!/docs/evidence/final-release/evaluator-playwright-report.zip
 
 # Local maintenance instructions and planning records.
 /.agents/
