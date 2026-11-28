@@ -1,0 +1,132 @@
+{
+  "hardware": {
+    "renderer": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.31041.1004)",
+    "frameStatistics": {
+      "fps": {
+        "before": 184.37940975246158,
+        "after": 179.90731205515556,
+        "percentChange": -2.4254865027011574
+      },
+      "meanFrameMs": {
+        "before": 5.423599095704608,
+        "after": 5.55841776844191,
+        "percentChange": 2.485778730291388
+      },
+      "p95Ms": {
+        "before": 11.5,
+        "after": 5.699999999254942,
+        "percentChange": -50.43478261517442
+      },
+      "maxFrameMs": {
+        "before": 89.1000000005588,
+        "after": 16.100000001490116,
+        "percentChange": -81.93041526218951
+      }
+    },
+    "currentCombat": {
+      "score": 59,
+      "peakEntities": 18,
+      "peakEnemies": 2,
+      "peakProjectiles": 8
+    },
+    "memory": {
+      "previous": {
+        "initialHarborMiB": 5.496616363525391,
+        "warmResultMiB": 10.750286102294922,
+        "resumedHarborMiB": 11.071949005126953,
+        "resultMiB": [
+          11.070068359375,
+          11.02056884765625,
+          11.119239807128906,
+          11.154499053955078,
+          11.224143981933594
+        ],
+        "resultMinimumMiB": 11.02056884765625,
+        "resultMaximumMiB": 11.224143981933594,
+        "resultMeanMiB": 11.117704010009765
+      },
+      "current": {
+        "initialHarborMiB": 5.4935302734375,
+        "warmResultMiB": 10.708259582519531,
+        "resumedHarborMiB": 11.02811050415039,
+        "resultMiB": [
+          11.03066635131836,
+          11.143447875976562,
+          11.239215850830078,
+          11.26699447631836,
+          11.178775787353516
+        ],
+        "resultMinimumMiB": 11.03066635131836,
+        "resultMaximumMiB": 11.26699447631836,
+        "resultMeanMiB": 11.171820068359375
+      },
+      "meanResultHeapDelta": {
+        "before": 11.117704010009765,
+        "after": 11.171820068359375,
+        "percentChange": 0.4867557033438441
+      },
+      "finalResultHeapDelta": {
+        "before": 11.224143981933594,
+        "after": 11.178775787353516,
+        "percentChange": -0.40420182290161755
+      },
+      "returnedHarborHeapDelta": {
+        "before": 11.071949005126953,
+        "after": 11.02811050415039,
+        "percentChange": -0.39594204196806704
+      }
+    }
+  },
+  "swiftshader": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+    "frameStatistics": {
+      "fps": {
+        "before": 26.593511805840205,
+        "after": 34.69674533189226,
+        "percentChange": 30.4707162604696
+      },
+      "meanFrameMs": {
+        "before": 37.603157014425975,
+        "after": 28.821147068247594,
+        "percentChange": -23.35444851827009
+      },
+      "p95Ms": {
+        "before": 41.90000000037253,
+        "after": 32,
+        "percentChange": -23.627684964879492
+      },
+      "maxFrameMs": {
+        "before": 52.60000000055879,
+        "after": 40.100000001490116,
+        "percentChange": -23.76425855311005
+      }
+    },
+    "currentCombat": {
+      "score": 59,
+      "peakEntities": 18,
+      "peakEnemies": 2,
+      "peakProjectiles": 8
+    },
+    "memory": {
+      "previous": null,
+      "current": {
+        "initialHarborMiB": 5.250755310058594,
+        "warmResultMiB": 8.892131805419922,
+        "resumedHarborMiB": 9.444660186767578,
+        "resultMiB": [
+          9.259944915771484,
+          9.33681869506836,
+          9.464462280273438,
+          9.491512298583984,
+          9.574974060058594
+        ],
+        "resultMinimumMiB": 9.259944915771484,
+        "resultMaximumMiB": 9.574974060058594,
+        "resultMeanMiB": 9.425542449951172
+      },
+      "meanResultHeapDelta": null,
+      "finalResultHeapDelta": null,
+      "returnedHarborHeapDelta": null
+    }
+  }
+}

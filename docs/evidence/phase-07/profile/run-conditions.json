@@ -1,0 +1,16 @@
+[
+    {
+        "renderer":  "hardware",
+        "started":  "2026-11-28T02:29:42.4840664-03:00",
+        "ended":  "2026-11-28T02:34:03.6611763-03:00",
+        "knownConcurrentWorkloadPresentAtStart":  false,
+        "knownConcurrentWorkloadPresentAtEnd":  false
+    },
+    {
+        "renderer":  "swiftshader",
+        "started":  "2026-11-28T02:34:03.7583957-03:00",
+        "ended":  "2026-11-28T02:38:25.1803619-03:00",
+        "knownConcurrentWorkloadPresentAtStart":  false,
+        "knownConcurrentWorkloadPresentAtEnd":  false
+    }
+]

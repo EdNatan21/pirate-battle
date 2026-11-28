@@ -1,0 +1,462 @@
+.battle {
+  display: grid;
+  gap: clamp(8px, 1.2vw, 14px);
+}
+
+.battle-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.harbor-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.arena-frame[data-phase='preview'] {
+  width: min(100%, max(280px, calc((100svh - 16rem) * 16 / 9)));
+  margin-inline: auto;
+}
+
+.battle-menu,
+.battle-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.battle-button {
+  min-width: 112px;
+  min-height: 46px;
+  border: 0;
+  border-radius: 12px;
+  padding-inline: 15px;
+  color: #ffe9bb;
+  background: url('../../../reference/assets/png/default/ui/menu/button_secondary_normal.png') center / 100% 100% no-repeat;
+  font: 700 0.9rem/1.25 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.battle-button-primary {
+  color: #332112;
+  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_normal.png');
+}
+
+.battle-button:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+
+.battle-button-primary:hover:not(:disabled) {
+  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_hover.png');
+  filter: none;
+}
+
+.battle-button-primary:active:not(:disabled) {
+  background-image: url('../../../reference/assets/png/default/ui/menu/button_primary_pressed.png');
+}
+
+.battle-button:active:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.battle-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.battle :is(button, input, select, [tabindex='0']):focus-visible,
+.battle .arena-frame:focus-visible {
+  outline: 2px solid #ffe8ab;
+  outline-offset: 3px;
+}
+
+.battle :is(.arena-frame, .battle-hud, .battle-controls) {
+  --live-width: min(100%, max(280px, calc((100svh - 19.5rem) * 16 / 9)));
+}
+
+.battle:has([data-phase='playing'], [data-phase='paused'], [data-phase='ended']) :is(.arena-frame, .battle-hud, .battle-controls) {
+  width: var(--live-width);
+  margin-inline: auto;
+}
+
+.battle-hud {
+  display: flex;
+  min-width: 0;
+  gap: 6px;
+  align-items: stretch;
+}
+
+.battle-hud-stats {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 1.05fr 0.95fr 1.15fr;
+  gap: 5px;
+  margin: 0;
+  min-width: 0;
+}
+
+.battle-stat {
+  display: grid;
+  grid-template-columns: 16px minmax(0, max-content);
+  justify-content: center;
+  align-content: center;
+  gap: 0 clamp(3px, 0.7vw, 7px);
+  color: #ffefce;
+  background: url('../../../reference/assets/png/default/ui/hud/counter_panel.png') center / 100% 100% no-repeat;
+  min-width: 0;
+  min-height: 45px;
+  padding-inline: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.battle-stat img {
+  align-self: center;
+  width: clamp(13px, 3vw, 17px);
+  grid-row: 1 / 3;
+}
+
+.battle-stat dt {
+  font-weight: 650;
+  font-size: clamp(0.55rem, 1.65vw, 0.72rem);
+  color: #ecd6a9;
+  white-space: nowrap;
+}
+
+.battle-stat dd {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(0.74rem, 2.1vw, 1.1rem);
+  white-space: nowrap;
+}
+
+.battle-pause,
+.battle-control-icon {
+  display: grid;
+  place-items: center;
+  background: url('../../../reference/assets/png/default/ui/controls/button_round_normal.png') center / contain no-repeat;
+}
+
+.battle-pause {
+  flex: 0 0 45px;
+  align-self: center;
+  width: 45px;
+  height: 45px;
+  border: 0;
+  border-radius: 50%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.battle-pause img {
+  width: 25px;
+}
+
+.battle-pause:disabled {
+  opacity: 0.62;
+  cursor: default;
+}
+
+.battle-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 3fr);
+  gap: clamp(6px, 3vw, 24px);
+  touch-action: none;
+  user-select: none;
+}
+
+.battle-control-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(44px, 1fr));
+  align-items: start;
+  gap: clamp(1px, 0.4vw, 6px);
+  padding: 5px 0;
+  border: 1px solid #426471;
+  border-radius: 12px;
+  background-color: #122d3a;
+}
+
+.battle-control-group[aria-label='Steering'] {
+  grid-template-columns: repeat(4, minmax(44px, 1fr));
+}
+
+.battle-control[data-action='reverse'] img {
+  rotate: 180deg;
+}
+
+.battle-control {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-width: 0;
+  border: 0;
+  border-radius: 6px;
+  padding: 0 1px 2px;
+  color: #ffedca;
+  background: transparent;
+  font: 650 clamp(0.58rem, 1.65vw, 0.78rem)/1.1 system-ui, sans-serif;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.battle-control:focus-visible {
+  outline-offset: 0;
+}
+
+.battle-control-icon {
+  width: clamp(43px, 6vw, 56px);
+  aspect-ratio: 1;
+}
+
+.battle-control-icon img {
+  width: 62%;
+  pointer-events: none;
+}
+
+.battle-control[data-held='true'] .battle-control-icon {
+  background-image:
+    url('../../../reference/assets/png/default/ui/controls/button_round_pressed.png'),
+    url('../../../reference/assets/png/default/ui/controls/button_round_normal.png');
+}
+
+.battle-control kbd,
+.battle-instructions kbd {
+  color: #ecd6a9;
+  font: 600 clamp(0.55rem, 1.4vw, 0.72rem)/1.15 system-ui, sans-serif;
+}
+
+.battle-instructions {
+  display: grid;
+  gap: 8px;
+  margin-block-start: 4px;
+  color: #f9e5bb;
+}
+
+.battle-instructions p,
+.battle-instructions dl {
+  margin: 0;
+}
+
+.battle-instructions dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.battle-instructions dl div {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  border: 1px solid #48636c;
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: #122d3a;
+  font-size: 0.8rem;
+}
+
+.battle-instructions dd {
+  margin: 0;
+}
+
+.battle-instructions p {
+  color: #d5e1de;
+  font-size: 0.8rem;
+}
+
+.battle-dialog {
+  width: min(460px, calc(100% - 28px));
+  max-height: calc(100svh - 24px);
+  border: clamp(14px, 3vw, 22px) solid transparent;
+  border-image: var(--harbor-panel) 80 64 fill stretch;
+  padding: clamp(8px, 2vw, 17px);
+  color: #ffedca;
+  background: #152936 padding-box;
+  box-shadow: 0 18px 54px -12px #071317d9;
+  text-align: center;
+  color-scheme: dark;
+}
+
+.battle-dialog::backdrop {
+  background-color: #05141b9c;
+}
+
+.battle-dialog h2 {
+  margin: 0 0 10px;
+  font: 700 clamp(1.55rem, 5vw, 2.25rem)/1 Georgia, serif;
+}
+
+.battle-dialog p {
+  margin: 0 0 14px;
+  color: #e9d4ab;
+  font-size: 0.9rem;
+}
+
+.battle-dialog-actions {
+  justify-content: center;
+}
+
+.battle-dialog .battle-instructions {
+  margin-block: 14px;
+  text-align: start;
+}
+
+.battle-options {
+  display: grid;
+  gap: 10px;
+  text-align: start;
+}
+
+.battle-option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(64px, 74px);
+  align-items: center;
+  gap: 3px 8px;
+}
+
+.battle-option label {
+  font-weight: 650;
+  font-size: 0.9rem;
+}
+
+.battle-option input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #b99865;
+  border-radius: 6px;
+  padding: 6px;
+  background: #142a36;
+  color: #ffedca;
+  font: inherit;
+}
+
+.battle-mute {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.battle-mute input {
+  width: 20px;
+  height: 20px;
+  accent-color: #f5be6c;
+}
+
+.battle-option small,
+.battle-option .battle-form-error {
+  grid-column: 1 / -1;
+  color: #ebdcb8;
+}
+
+.battle-option .battle-form-error {
+  margin: 0;
+  color: #ffd0bc;
+}
+
+.battle-result {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 6vw, 40px);
+  margin: 12px 0;
+}
+
+.battle-result dt {
+  color: #ecd6a9;
+  font-size: 0.78rem;
+}
+
+.battle-result dd {
+  margin: 2px 0 0;
+  color: #ffd48b;
+  font: 750 clamp(1.25rem, 5vw, 2rem)/1.15 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (pointer: coarse) {
+  .battle-control kbd {
+    display: none;
+  }
+}
+
+@media (min-width: 721px) and (min-height: 541px) {
+  .game-shell:has(.arena-frame:is([data-phase='playing'], [data-phase='paused'], [data-phase='ended'])) .game-heading img {
+    width: 198px;
+  }
+
+  .battle-hud-stats {
+    grid-template-columns: 156px 1fr 124px 156px;
+  }
+
+  .battle-stat:nth-child(2) {
+    grid-column: 3;
+  }
+}
+
+@media (max-width: 360px) {
+  .battle-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .battle-stat {
+    grid-template-columns: minmax(0, max-content);
+  }
+
+  .battle-stat img {
+    display: none;
+  }
+
+  .battle :is(.arena-frame, .battle-hud, .battle-controls) {
+    --live-width: 100%;
+  }
+}
+
+@media (max-height: 540px) and (min-width: 500px) and (orientation: landscape) {
+  .arena-frame[data-phase='preview'] {
+    width: min(100%, max(280px, calc((100svh - 11rem) * 16 / 9)));
+  }
+
+  .battle {
+    position: relative;
+    gap: 6px;
+  }
+
+  .battle :is(.arena-frame, .battle-hud) {
+    --live-width: min(calc(100% - 144px), max(180px, calc((100svh - 8rem) * 16 / 9)));
+  }
+
+  .battle:has([data-phase='playing']) .battle-controls {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    width: 100%;
+    grid-template-columns: repeat(2, 64px);
+    justify-content: space-between;
+    pointer-events: none;
+  }
+
+  .battle-control-group,
+  .battle-control-group[aria-label='Steering'] {
+    grid-template-columns: 1fr;
+    pointer-events: auto;
+  }
+
+  .battle-control-icon {
+    width: 44px;
+  }
+
+  .battle-control {
+    font-size: 0.7rem;
+  }
+
+  .battle-control kbd {
+    display: none;
+  }
+}

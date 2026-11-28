@@ -1,0 +1,152 @@
+.records-tabs {
+  display: flex;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid #43616d;
+  border-radius: 10px;
+  background: #102935;
+}
+
+.records-tabs [role='tab'] {
+  min-height: 44px;
+  padding-inline: clamp(8px, 2vw, 18px);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #f9e9ca;
+  font: 700 0.82rem system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.records-tabs [aria-selected='true'] {
+  color: #f8d291;
+  border-color: #8f6944;
+  background: #233943;
+}
+
+.records-panel {
+  min-width: 0;
+  padding: clamp(5px, 1.5vw, 15px);
+  border: clamp(12px, 2vw, 20px) solid transparent;
+  border-image: var(--harbor-panel) 80 64 fill stretch;
+  background: #152936 padding-box;
+  box-shadow: 0 15px 35px -12px #071720c9;
+}
+
+.records-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 12px 24px;
+  margin-bottom: 18px;
+}
+
+.records-heading h2 {
+  margin: 0;
+  font: 700 clamp(1.55rem, 4vw, 2.4rem)/1.1 Georgia, serif;
+}
+
+.records-heading p,
+.records-panel > p {
+  margin: 7px 0;
+  color: #edddbc;
+}
+
+.records-network {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 8px;
+  align-items: end;
+  max-width: 100%;
+}
+
+.records-network label {
+  grid-column: 1 / -1;
+  color: #edddbc;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.records-network select {
+  min-height: 44px;
+  min-width: 0;
+  padding: 5px 8px;
+  border: 1px solid #a57945;
+  border-radius: 6px;
+  background: #142b37;
+  color: #fff0d1;
+  font: inherit;
+}
+
+.records-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #486270;
+  border-radius: 8px;
+}
+
+.records-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #f9e9ca;
+  text-align: start;
+  font-size: clamp(0.75rem, 1.5vw, 0.95rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.records-table-wrap th,
+.records-table-wrap td {
+  padding: 9px clamp(7px, 1.5vw, 16px);
+  text-align: start;
+}
+
+.records-table-wrap thead {
+  color: #ffda9a;
+  background: #152936;
+}
+
+.records-table-wrap tbody tr {
+  border-top: 1px solid #435662;
+}
+
+.records-table-wrap tr[data-player='current'] {
+  background: #344949;
+}
+
+.records-message,
+.records-pending {
+  padding: 12px;
+  background: #142a37;
+  border: 1px solid #486270;
+  border-radius: 8px;
+  margin-block: 10px;
+}
+
+.records-pending h3,
+.records-pending ul {
+  margin: 0;
+}
+
+.records-pending ul {
+  padding: 0;
+  list-style: none;
+}
+
+.records-pending li,
+.records-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+
+.records-pending li {
+  justify-content: space-between;
+}
+
+.records-pagination {
+  justify-content: center;
+  margin-top: 12px;
+}

@@ -1,0 +1,25 @@
+{
+  "samples": 33176,
+  "wallSeconds": 179.92790000000036,
+  "activeSeconds": 180,
+  "seed": 1,
+  "score": 59,
+  "health": "90 / 100",
+  "fps": 184.37940975246158,
+  "meanFrameMs": 5.423599095704608,
+  "p95Ms": 11.5,
+  "maxFrameMs": 89.1000000005588,
+  "averageEnemies": 0.747618760549795,
+  "maxEnemies": 2,
+  "averageProjectiles": 3.3260188087774294,
+  "maxProjectiles": 8,
+  "averageEntities": 6.878858210754762,
+  "maxEntities": 18,
+  "busy": {
+    "samples": 2715,
+    "meanFrameMs": 5.372486187846264,
+    "fps": 186.13356368643966,
+    "p95Ms": 11.599999999627471
+  },
+  "rootCommitsFromStartThroughResult": 243
+}

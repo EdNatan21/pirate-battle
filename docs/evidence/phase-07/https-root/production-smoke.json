@@ -1,0 +1,50 @@
+{
+  "browser": "159.0.8154.6",
+  "viewport": "1366x768",
+  "mobileViewport": "844x390",
+  "base": "/",
+  "https": true,
+  "worker": {
+    "scope": "https://127.0.0.1:4184/",
+    "script": "https://127.0.0.1:4184/mockServiceWorker.js",
+    "secure": true
+  },
+  "api": [
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/ranking",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    }
+  ],
+  "audio": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "consoleErrors": [],
+  "restored": true,
+  "assetRecovery": true,
+  "rankingErrorUsable": true,
+  "productionHooksAbsent": true
+}

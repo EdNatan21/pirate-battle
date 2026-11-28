@@ -1,0 +1,118 @@
+:root {
+  color: #f7e9cb;
+  background: #0b1c28;
+  font-family: system-ui, sans-serif;
+  color-scheme: dark;
+  --harbor-panel: url('../../reference/assets/png/retina/ui/menu/panel_menu.png');
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, #193946 0%, transparent 72%),
+    #0b1c28;
+}
+
+.game-shell {
+  width: min(1120px, calc(100% - 2 * clamp(16px, 4vw, 48px)));
+  min-height: 100svh;
+  margin-inline: auto;
+  padding-block: clamp(24px, 5vh, 54px);
+}
+
+.game-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: clamp(12px, 2.2vw, 24px);
+}
+
+.game-heading h1 {
+  margin: 0;
+}
+
+.game-heading h1 img {
+  display: block;
+  width: clamp(180px, 26vw, 276px);
+  height: auto;
+}
+
+.arena-frame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #98734a;
+  border-radius: 14px;
+  background-color: #10374a;
+  box-shadow: 0 0 0 4px #0a1720, 0 16px 48px #050e16b3;
+}
+
+.arena-host {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.arena-host canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.arena-message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: radial-gradient(ellipse, #19546a, #102b3a);
+  text-align: center;
+}
+
+.arena-message p {
+  margin: 0;
+}
+
+.arena-retry {
+  min-height: 44px;
+  border: 1px solid #ddb779;
+  border-radius: 6px;
+  padding: 8px 20px;
+  color: #282019;
+  background: #f4d5a0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.arena-retry:hover {
+  background: #ffebc5;
+}
+
+.arena-retry:focus-visible {
+  outline: 2px solid #fff0ce;
+  outline-offset: 3px;
+}
+
+@media (max-height: 540px) and (min-width: 500px) and (orientation: landscape) {
+  .game-shell {
+    padding-block: 8px;
+  }
+
+  .game-heading {
+    margin-bottom: 8px;
+  }
+
+  .game-heading h1 img {
+    width: 132px;
+  }
+}

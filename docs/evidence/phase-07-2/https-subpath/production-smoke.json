@@ -1,0 +1,50 @@
+{
+  "browser": "159.0.8154.6",
+  "viewport": "1366x768",
+  "mobileViewport": "844x390",
+  "base": "/pirate-battle/",
+  "https": true,
+  "worker": {
+    "scope": "https://127.0.0.1:4184/pirate-battle/",
+    "script": "https://127.0.0.1:4184/pirate-battle/mockServiceWorker.js",
+    "secure": true
+  },
+  "api": [
+    {
+      "path": "/pirate-battle/api/matches",
+      "method": "POST",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/pirate-battle/api/ranking",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    },
+    {
+      "path": "/pirate-battle/api/matches",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    },
+    {
+      "path": "/pirate-battle/api/matches",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    }
+  ],
+  "audio": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "consoleErrors": [],
+  "restored": true,
+  "assetRecovery": true,
+  "rankingErrorUsable": true,
+  "productionHooksAbsent": true
+}

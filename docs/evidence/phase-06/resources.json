@@ -1,0 +1,390 @@
+{
+  "environment": {
+    "os": "Windows 11 Pro",
+    "release": "10.0.26300",
+    "processor": "AMD Ryzen 5 5500                               ",
+    "logicalProcessors": 12,
+    "memoryBytes": 17045200896,
+    "browser": "159.0.8154.6",
+    "channel": "chromium",
+    "node": "v26.13.1",
+    "headless": true,
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "devicePixelRatio": 1,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.31041.1004)",
+    "graphics": [
+      {
+        "vendorString": "",
+        "deviceString": "AMD Radeon RX 7600"
+      },
+      {
+        "vendorString": "",
+        "deviceString": "Microsoft Basic Render Driver"
+      }
+    ]
+  },
+  "match": {
+    "sessionSeconds": 180,
+    "spawnIntervalSeconds": 3,
+    "seed": 1
+  },
+  "requests": [
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "73b0e52a-3173-484f-a2d5-30bcd94c48f8",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "666f4344-86ab-4574-8861-8fa561375e49",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "7ccc97ec-f754-4323-bf19-96480c88e89b",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "a2042dd0-28a9-434f-b20c-e4f1909f8ec5",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "f03b3bc2-8ab1-41c1-9f09-d27574e79b4f",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "POST",
+      "id": "949d05c4-77d9-458d-a52e-605b34993dbc",
+      "status": 201,
+      "worker": true
+    },
+    {
+      "path": "/api/ranking",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    },
+    {
+      "path": "/api/matches",
+      "method": "GET",
+      "status": 200,
+      "worker": true
+    }
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "memory": [
+    {
+      "label": "Initial harbor",
+      "heapBytes": 5763620,
+      "backingBytes": 916810,
+      "documents": 1,
+      "nodes": 73,
+      "jsEventListeners": 197,
+      "phase": "preview",
+      "canvas": 1,
+      "commits": 8,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Warm result",
+      "heapBytes": 11272492,
+      "backingBytes": 1517587,
+      "documents": 1,
+      "nodes": 129,
+      "jsEventListeners": 227,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 251,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 1 start",
+      "heapBytes": 11450616,
+      "backingBytes": 1517795,
+      "documents": 1,
+      "nodes": 149,
+      "jsEventListeners": 240,
+      "phase": "playing",
+      "canvas": 1,
+      "commits": 252,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 2,
+        "window.keyup.false": 1,
+        "window.blur.false": 1,
+        "document.visibilitychange.false": 1
+      },
+      "tickerStarted": true,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 1 result",
+      "heapBytes": 11607808,
+      "backingBytes": 1531600,
+      "documents": 1,
+      "nodes": 128,
+      "jsEventListeners": 228,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 274,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 4
+    },
+    {
+      "label": "Cycle 2 start",
+      "heapBytes": 11699392,
+      "backingBytes": 1532096,
+      "documents": 1,
+      "nodes": 180,
+      "jsEventListeners": 247,
+      "phase": "playing",
+      "canvas": 1,
+      "commits": 275,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 2,
+        "window.keyup.false": 1,
+        "window.blur.false": 1,
+        "document.visibilitychange.false": 1
+      },
+      "tickerStarted": true,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 2 result",
+      "heapBytes": 11555904,
+      "backingBytes": 1530864,
+      "documents": 1,
+      "nodes": 159,
+      "jsEventListeners": 234,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 297,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 4
+    },
+    {
+      "label": "Cycle 3 start",
+      "heapBytes": 11524468,
+      "backingBytes": 1530919,
+      "documents": 1,
+      "nodes": 180,
+      "jsEventListeners": 246,
+      "phase": "playing",
+      "canvas": 1,
+      "commits": 298,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 2,
+        "window.keyup.false": 1,
+        "window.blur.false": 1,
+        "document.visibilitychange.false": 1
+      },
+      "tickerStarted": true,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 3 result",
+      "heapBytes": 11659368,
+      "backingBytes": 1530900,
+      "documents": 1,
+      "nodes": 159,
+      "jsEventListeners": 234,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 320,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 4
+    },
+    {
+      "label": "Cycle 4 start",
+      "heapBytes": 11620456,
+      "backingBytes": 1530955,
+      "documents": 1,
+      "nodes": 180,
+      "jsEventListeners": 246,
+      "phase": "playing",
+      "canvas": 1,
+      "commits": 321,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 2,
+        "window.keyup.false": 1,
+        "window.blur.false": 1,
+        "document.visibilitychange.false": 1
+      },
+      "tickerStarted": true,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 4 result",
+      "heapBytes": 11696340,
+      "backingBytes": 1530936,
+      "documents": 1,
+      "nodes": 159,
+      "jsEventListeners": 234,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 343,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 4
+    },
+    {
+      "label": "Cycle 5 start",
+      "heapBytes": 11649428,
+      "backingBytes": 1530991,
+      "documents": 1,
+      "nodes": 180,
+      "jsEventListeners": 246,
+      "phase": "playing",
+      "canvas": 1,
+      "commits": 344,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 2,
+        "window.keyup.false": 1,
+        "window.blur.false": 1,
+        "document.visibilitychange.false": 1
+      },
+      "tickerStarted": true,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    },
+    {
+      "label": "Cycle 5 result",
+      "heapBytes": 11769368,
+      "backingBytes": 1530972,
+      "documents": 1,
+      "nodes": 159,
+      "jsEventListeners": 234,
+      "phase": "ended",
+      "canvas": 1,
+      "commits": 366,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 4
+    },
+    {
+      "label": "Return to harbor",
+      "heapBytes": 11609780,
+      "backingBytes": 1530966,
+      "documents": 1,
+      "nodes": 123,
+      "jsEventListeners": 225,
+      "phase": "preview",
+      "canvas": 1,
+      "commits": 367,
+      "listeners": {
+        "window.visibilitychange.false": 1,
+        "window.keydown.false": 1,
+        "window.keyup.false": 0,
+        "window.blur.false": 0,
+        "document.visibilitychange.false": 0
+      },
+      "tickerStarted": false,
+      "tickerListeners": 2,
+      "stageChildren": 1,
+      "textures": 44,
+      "dynamicViews": 0
+    }
+  ]
+}
