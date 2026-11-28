@@ -11,6 +11,8 @@ import fireRightIcon from '../../../reference/assets/png/default/ui/controls/ico
 
 type SetAction = (action: BattleAction, pointerId: number, pressed: boolean) => void;
 
+const touchLandscapeQuery = '(pointer: coarse) and (orientation: landscape)';
+
 const controls = [
   { action: 'turnLeft', label: 'Turn left', keys: 'A / ← / Z', icon: turnLeftIcon, keyboardId: -1 },
   { action: 'forward', label: 'Forward', keys: 'W / ↑', icon: forwardIcon, keyboardId: -2 },
@@ -100,8 +102,19 @@ function HoldButton({ control, setAction }: { control: Control; setAction: SetAc
 }
 
 export function BattleControls({ setAction }: { setAction: SetAction }) {
+  const [landscape, setLandscape] = useState(() => window.matchMedia(touchLandscapeQuery).matches);
+
+  useEffect(() => {
+    const orientation = window.matchMedia(touchLandscapeQuery);
+    const update = () => setLandscape(orientation.matches);
+    orientation.addEventListener('change', update);
+    update();
+    return () => orientation.removeEventListener('change', update);
+  }, []);
+
+  // Remount the buttons on rotation so their cleanup releases held inputs.
   return (
-    <div className="battle-controls" aria-label="Battle controls">
+    <div className="battle-controls" aria-label="Battle controls" key={landscape ? 'landscape' : 'portrait'}>
       <div className="battle-control-group" aria-label="Steering" role="group">
         {controls.slice(0, 4).map((control) => <HoldButton key={control.action} control={control} setAction={setAction} />)}
       </div>

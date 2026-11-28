@@ -194,7 +194,7 @@ export function ArenaPreview() {
   }
 
   return (
-    <div className="battle">
+    <div className="battle" data-phase={phase}>
       {phase === 'preview' && (
         <>
         <div className="harbor-navigation">

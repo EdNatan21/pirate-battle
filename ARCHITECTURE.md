@@ -36,6 +36,8 @@ React hosts the PixiJS canvas and sends start, pause, resume, restart or exit co
 
 The canvas fits the logical arena to the available CSS size and keeps framebuffer density separate from world units. The host starts from a checked catalog, exposes loading and retry, and ignores stale asynchronous completions. Pausing or finishing stops the ticker and disposes play-specific listeners. Restart and return to Harbor discard the old battle and clear its rendered entities. The Harbor preview keeps one mounted renderer and texture lease for reuse. Host disposal removes the canvas, observers and ticker, then releases the owned textures after the final lease closes. The arena tests exercise successful and interrupted initialization under React Strict Mode.
 
+On phones, CSS fits the whole 16:9 world and positions the steering cross and weapon triangle outside it. Rotating the device remounts the held-button controls so their cleanup clears active touches. The PixiJS canvas and simulation stay mounted. [Viewport and runtime asset decision](docs/decisions/ADR-004-viewport-and-assets.md).
+
 Battle effects carry optional sound cues. The runtime sends each cue to the battle screen's audio adapter, which opens Web Audio from Play or Resume, bounds overlapping voices and handles errors separately from gameplay. The audio adapter stops voices on pause or exit and closes on mute or owner disposal. The browser stores the preference separately from the match settings used for ranking.
 
 ## Match records and persistence

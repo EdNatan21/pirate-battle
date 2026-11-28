@@ -460,3 +460,158 @@
     display: none;
   }
 }
+
+@media (pointer: coarse) and (max-width: 540px),
+  (pointer: coarse) and (max-height: 540px) and (min-width: 500px) and (orientation: landscape) {
+  .game-shell {
+    --mobile-top: max(4px, env(safe-area-inset-top));
+    --mobile-bottom: max(4px, env(safe-area-inset-bottom));
+    --mobile-left: max(4px, env(safe-area-inset-left));
+    --mobile-right: max(4px, env(safe-area-inset-right));
+    --mobile-height: calc(100vh - var(--mobile-top) - var(--mobile-bottom));
+    margin-left: max(clamp(16px, 4vw, 48px), var(--mobile-left));
+    width: calc(100% - max(clamp(16px, 4vw, 48px), var(--mobile-left))
+      - max(clamp(16px, 4vw, 48px), var(--mobile-right)));
+    padding-top: max(clamp(8px, 4vh, 32px), var(--mobile-top));
+    padding-bottom: max(12px, var(--mobile-bottom));
+  }
+
+  @supports (height: 100dvh) {
+    .game-shell {
+      --mobile-height: calc(100dvh - var(--mobile-top) - var(--mobile-bottom));
+    }
+  }
+
+  .game-shell:has(.battle:not([data-phase='preview'])) {
+    width: auto;
+    margin-inline: var(--mobile-left) var(--mobile-right);
+    padding-block: var(--mobile-top) var(--mobile-bottom);
+    min-height: 0;
+  }
+
+  .game-shell:has(.battle:not([data-phase='preview'])) .game-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .battle:not([data-phase='preview']) {
+    --touch-scale: 1.15;
+    --touch-size: min(calc(clamp(44px, 13vw, 56px) * var(--touch-scale)),
+      max(44px, calc((100vw - var(--mobile-left) - var(--mobile-right) - 20px) / 4)));
+    --touch-group-width: calc(3 * var(--touch-size) + 6px);
+    min-height: var(--mobile-height);
+    align-content: center;
+    gap: clamp(8px, 2dvh, 16px);
+  }
+
+  .battle:not([data-phase='preview']) :is(.arena-frame, .battle-hud, .battle-controls) {
+    --live-width: var(--mobile-arena-width, 100%);
+  }
+
+  .battle:not([data-phase='preview']) .battle-hud-stats {
+    grid-template-columns: 1.1fr 0.8fr 1.2fr;
+    gap: 3px;
+  }
+
+  .battle:not([data-phase='preview']) .battle-stat {
+    grid-template-columns: 12px minmax(0, max-content);
+    gap: 0 4px;
+    min-height: 44px;
+    padding-inline: 4px;
+  }
+
+  .battle:not([data-phase='preview']) .battle-stat img {
+    display: block;
+    width: 12px;
+  }
+
+  .battle[data-phase='playing'] .battle-controls {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: end;
+    touch-action: auto;
+    user-select: auto;
+    pointer-events: none;
+  }
+
+  .battle[data-phase='playing'] .battle-control-group {
+    width: min(100%, var(--touch-group-width));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px 0;
+    justify-self: start;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    pointer-events: none;
+  }
+
+  .battle[data-phase='playing'] .battle-control-group[aria-label='Weapons'] {
+    justify-self: end;
+  }
+
+  .battle[data-phase='playing'] .battle-control {
+    width: var(--touch-size);
+    min-width: 44px;
+    min-height: 44px;
+    justify-self: center;
+    gap: calc(1px * var(--touch-scale));
+    padding: 0;
+    font-size: calc(clamp(0.58rem, 2vw, 0.7rem) * var(--touch-scale));
+    pointer-events: auto;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  .battle[data-phase='playing'] .battle-control-icon {
+    width: var(--touch-size);
+  }
+
+  .battle-control-label {
+    white-space: nowrap;
+  }
+
+  .battle-control[data-action='forward'],
+  .battle-control[data-action='fireFront'] { grid-area: 1 / 2; }
+
+  .battle[data-phase='playing'] :is([data-action='turnLeft'], [data-action='fireLeft']) {
+    grid-area: 2 / 1;
+    justify-self: start;
+  }
+
+  .battle[data-phase='playing'] :is([data-action='turnRight'], [data-action='fireRight']) {
+    grid-area: 2 / 3;
+    justify-self: end;
+  }
+
+  .battle-control[data-action='reverse'] { grid-area: 3 / 2; }
+
+  .battle-dialog {
+    max-width: calc(100% - var(--mobile-left) - var(--mobile-right) - 16px);
+    max-height: calc(var(--mobile-height) - 16px);
+    margin-inline: auto;
+    inset-inline: var(--mobile-left) var(--mobile-right);
+    inset-block: var(--mobile-top) var(--mobile-bottom);
+    overscroll-behavior: contain;
+  }
+}
+
+@media (pointer: coarse) and (max-height: 540px) and (min-width: 500px) and (orientation: landscape) {
+  .battle:not([data-phase='preview']) {
+    /* Alternating rows leave room for larger hit targets in the original side lanes. */
+    --touch-size: calc(44px * var(--touch-scale));
+    --touch-group-width: 138px;
+    --wing: calc(var(--touch-group-width) + 6px);
+    --mobile-arena-width: min(calc(100% - 2 * var(--wing)),
+      max(180px, calc((var(--mobile-height) - 52px) * 16 / 9)));
+    gap: 4px;
+  }
+
+  .battle[data-phase='playing'] .battle-control-label {
+    display: none;
+  }
+}

@@ -3,7 +3,7 @@ import type { Page } from '@playwright/test'
 import { arena, holdKeys, openArena, startBattle } from '../support/gameplay'
 
 const desktopSizes = [[1920, 1080], [1366, 768], [1280, 720]] as const
-const mobileSizes = [[768, 1024], [390, 844], [844, 390]] as const
+const mobileSizes = [[768, 1024], [320, 568], [390, 844], [844, 390]] as const
 
 async function expectNoHorizontalOverflow(page: Page) {
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1)

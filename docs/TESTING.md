@@ -1,6 +1,6 @@
 # Testing and verification
 
-Run `npm run test:e2e` from the workspace with Chromium installed for Playwright. The suite covers arena loading, six viewport sizes, combat, lifecycle, keyboard and touch, audio, network behavior and visual comparisons in desktop and emulated mobile Chromium. The development harness controls seed and active time while inputs go through the game controls. See [final browser verification](evidence/phase-07-2.md#clean-source-verification). The Playwright Vite server has a separate dependency cache.
+Run `npm run test:e2e` from the workspace with Chromium installed for Playwright. The suite covers arena loading, responsive layouts, combat, lifecycle, keyboard and touch, audio, network behavior and visual comparisons in desktop and emulated mobile Chromium. The development harness controls seed and active time while inputs go through the game controls. The Playwright Vite server has a separate dependency cache. [Final regression](evidence/phase-08-7.md) · [Phone layout verification](evidence/phase-08-5.md).
 
 ## Harness and isolation
 

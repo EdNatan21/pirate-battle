@@ -24,7 +24,7 @@ Pirate Battle is a single-player, top-down naval shooter for desktop and mobile 
 | Fire left / right | Q / E |
 | Pause | Esc |
 
-Reverse travels opposite the bow at half forward speed. Hold steering and firing together on keyboard or with the on-screen controls. Mobile layouts support portrait and landscape. **Options** also stores the **Mute sound effects** preference. Audio loads after Play or Resume.
+Reverse travels opposite the bow at half forward speed. Hold movement, turning and firing together. On phones, steer with the four-button cross and fire with the three-button triangle. Portrait places the controls below the arena. Landscape places them to the sides so the entire arena stays visible. **Options** also stores the **Mute sound effects** preference. Audio loads after Play or Resume. [Phone layouts and device acceptance](docs/evidence/phase-08-5.md).
 
 ## Technology and architecture
 
@@ -76,7 +76,7 @@ The suite writes its HTML report to `playwright-report/index.html` and retains t
 
 ## Performance and known limitations
 
-The 180-second profile measures Pixi ticker callbacks and their intervals. The figures describe ticker activity in headless Chromium. [Release profiling and scope](docs/evidence/phase-07.md#performance-revalidation).
+The 180-second Phase 07 desktop profile measures Pixi ticker callbacks and their intervals in headless Chromium. This historical reference predates the final mobile release. [Release profiling and scope](docs/evidence/phase-07.md#performance-revalidation).
 
 | Controlled benchmark reference | Ticker FPS | Mean interval | p95 interval |
 | --- | ---: | ---: | ---: |

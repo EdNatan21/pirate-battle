@@ -23,7 +23,7 @@ The package supplies no separate license or attribution notice. The inventory cr
 
 ## Hosting
 
-The repository and the Vercel demo are public. The applicable terms for the supplied art and audio still need confirmation from the challenge owner. [Source repository](https://github.com/EdNatan21/pirate-battle) · [Public demo](https://pirate-battle-olive.vercel.app/).
+The repository and the Vercel demo are public. The mobile release uses the same GitHub-to-Vercel integration and production URL. [Mobile release evidence](evidence/phase-08-7.md). The applicable terms for the supplied art and audio still need confirmation from the challenge owner. [Source repository](https://github.com/EdNatan21/pirate-battle) · [Public demo](https://pirate-battle-olive.vercel.app/).
 
 | Platform | Setup and trade-off |
 | --- | --- |
