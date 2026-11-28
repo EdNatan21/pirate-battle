@@ -2,7 +2,7 @@
 
 Pirate Battle is a single-player, top-down naval shooter for desktop and mobile browsers. Pilot a ship through an island arena, evade Chasers and Shooters, and score by sinking enemy ships before time or health runs out.
 
-**Public demo** — URL reserved for the approved release.
+**Public demo** — [Play Pirate Battle on Vercel](https://pirate-battle-olive.vercel.app/).
 
 ## Gameplay
 

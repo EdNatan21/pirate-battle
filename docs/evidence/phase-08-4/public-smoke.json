@@ -1,0 +1,238 @@
+{
+  "url": "https://pirate-battle-olive.vercel.app/",
+  "revision": "7f7fa8b27320560c954c8ad8ab7c77a553bdde4e",
+  "sessionsStartedAtUtc": {
+    "desktop": "2026-11-28T06:46:19.524Z",
+    "deploymentAndRecords": "2026-11-28T06:47:26.247Z",
+    "touchAndCombat": "2026-11-28T06:51:00.791Z"
+  },
+  "checkout": {
+    "source": "https://github.com/EdNatan21/pirate-battle",
+    "node": "26.13.1",
+    "npm": "11.20.0",
+    "trackedFiles": 165,
+    "buildFiles": 78,
+    "commandsPassed": [
+      "npm ci",
+      "npm run typecheck",
+      "npm run lint",
+      "npm run build"
+    ],
+    "npmAuditVulnerabilitiesReported": 0
+  },
+  "deployment": {
+    "checkedFiles": 78,
+    "htmlCanonicalSha256": "0a8c8e5d89e16766fe2865e03146acabacb8daaac58b91d886ecd39c0ce58a93",
+    "deployedSha": "7f7fa8b27320560c954c8ad8ab7c77a553bdde4e",
+    "gitHead": "7f7fa8b27320560c954c8ad8ab7c77a553bdde4e",
+    "vercelGitHubStatus": "success",
+    "seconds": 1
+  },
+  "desktop": {
+    "viewport": "1366x768",
+    "browser": "159.0.8154.6",
+    "serviceWorker": {
+      "secure": true,
+      "scope": "https://pirate-battle-olive.vercel.app/",
+      "state": "activated",
+      "controller": "https://pirate-battle-olive.vercel.app/mockServiceWorker.js",
+      "hooksAbsent": true
+    },
+    "keyboard": {
+      "start": {
+        "x": 479.99999999999994,
+        "y": 358.888888888889
+      },
+      "forward": {
+        "x": 480,
+        "y": 302.5925925925927
+      },
+      "reverse": {
+        "x": 479.99999999999994,
+        "y": 329.25925925925935
+      },
+      "left": {
+        "x": 459.85185185185196,
+        "y": 305.5555555555553
+      },
+      "stopped": {
+        "x": 655.4074074074075,
+        "y": 329.25925925925935
+      },
+      "still": {
+        "x": 655.4074074074075,
+        "y": 328.07407407407396
+      },
+      "shotCounts": {
+        "Space": 36,
+        "q": 74,
+        "e": 72
+      }
+    },
+    "foes1": [
+      {
+        "x": 268.83950617283944,
+        "y": 459.02386831275675,
+        "count": 90
+      }
+    ],
+    "foes2": [
+      {
+        "x": 357.9259259259259,
+        "y": 428.8148148148153,
+        "count": 62
+      }
+    ],
+    "pauseFrozenAt": "00:52",
+    "optionsPersisted": true,
+    "resultRegistered": true,
+    "playAgain": true,
+    "mainMenu": true,
+    "seconds": 38,
+    "events": {
+      "pageErrors": [],
+      "consoleErrors": [],
+      "network": [],
+      "api": [
+        {
+          "path": "/api/ranking",
+          "method": "GET",
+          "status": 200,
+          "worker": true,
+          "page": 1
+        },
+        {
+          "path": "/api/ranking",
+          "method": "GET",
+          "status": 200,
+          "worker": true,
+          "page": 1
+        },
+        {
+          "path": "/api/matches",
+          "method": "POST",
+          "status": 201,
+          "worker": true,
+          "sameIdempotencyKey": true
+        }
+      ],
+      "audio": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "mobile": {
+    "browser": "159.0.8154.6",
+    "phoneView": [
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "reverseUnits": 32,
+        "changedProjectileColorChannels": 137
+      },
+      {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "reverseUnits": 35,
+        "changedProjectileColorChannels": 197
+      }
+    ],
+    "events": {
+      "pageErrors": [],
+      "consoleErrors": [],
+      "network": [],
+      "api": [
+        {
+          "path": "/api/ranking",
+          "method": "GET",
+          "status": 200,
+          "worker": true,
+          "page": 1
+        }
+      ],
+      "audio": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "seconds": 4
+  },
+  "scoring": {
+    "browser": "159.0.8154.6",
+    "hitScore": 1,
+    "kinds": [
+      "Chaser",
+      "Shooter"
+    ],
+    "movement": {
+      "Shooter": [
+        {
+          "x": 79,
+          "y": 474
+        },
+        {
+          "x": 186,
+          "y": 443
+        }
+      ],
+      "Chaser": [
+        {
+          "x": 901,
+          "y": 237
+        },
+        {
+          "x": 721,
+          "y": 289
+        }
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "initialHealth": "100 / 100",
+        "current": "80 / 100"
+      }
+    ],
+    "unhandledPageErrors": 0,
+    "seconds": 10
+  },
+  "records": {
+    "browser": "159.0.8154.6",
+    "checks": [
+      "ranking pagination",
+      "empty lists, loading, out-of-order, variable latency, timeout, connection and HTTP error scenarios",
+      "timeout after write, refresh, retry 200, one visible occurrence in ranking and history",
+      "pending 503 survives refresh, recovery 201, gameplay remains accessible",
+      "real history pagination over six games and no registration when abandoning",
+      "reset clears completed matches, persists after refresh"
+    ],
+    "positiveScore": false,
+    "timedScore": 0,
+    "counts": {
+      "GET /api/ranking 200": 17,
+      "GET /api/ranking 400": 1,
+      "GET /api/ranking 500": 2,
+      "GET /api/ranking 503": 3,
+      "GET /api/matches 200": 11,
+      "GET /api/matches 503": 2,
+      "POST /api/matches 200": 1,
+      "POST /api/matches 503": 1,
+      "POST /api/matches 201": 5
+    },
+    "expectedApiFailureEvents": 10,
+    "expectedErrorConsoleMessages": 11,
+    "unhandledPageErrors": 0,
+    "seconds": 90
+  }
+}

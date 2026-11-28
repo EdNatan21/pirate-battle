@@ -1,0 +1,317 @@
+{
+  "matched": [
+    {
+      "path": "assets/arena/cannonball.png",
+      "sha256": "15d822992f65219aa7d5cfc8aec4b3d4bcff9425943381c2b4ff3acd049eb596"
+    },
+    {
+      "path": "assets/arena/chaser-ship-critical.png",
+      "sha256": "ed232b939be1ebd185c47d5c433a7bf5001eccbd4403625cadbf418433f42210"
+    },
+    {
+      "path": "assets/arena/chaser-ship-damaged.png",
+      "sha256": "a7a6bc40a4295bbf8a01e56880fe766ceca5a87112ba3166b65fc43137888b20"
+    },
+    {
+      "path": "assets/arena/chaser-ship.png",
+      "sha256": "a227b2ee5d0f01037bace5612c8017b01a593c1c3d5239c7de883771800b4eac"
+    },
+    {
+      "path": "assets/arena/explosion-large.png",
+      "sha256": "7dbaa89566795722f6a14f9e318f9416e5b8a2acdcb971497756346a5dab019e"
+    },
+    {
+      "path": "assets/arena/explosion-medium.png",
+      "sha256": "79c9825aae356f1d05119d1b64af7d884213d87ca364b767f9e014a1d52625d2"
+    },
+    {
+      "path": "assets/arena/explosion-small.png",
+      "sha256": "0adae6d35359021634957d423d12d843f0b614e176a8f50740ead538f6856a8a"
+    },
+    {
+      "path": "assets/arena/island-green-c1.png",
+      "sha256": "befe5aec67ba9f7b7ae4c1872793bffb9de7938062cb870025b2318ce13d31be"
+    },
+    {
+      "path": "assets/arena/island-green-c2.png",
+      "sha256": "9762bab671895b66eb89fd373881e81af7f4eec7a8dff24e9d9007b2f59b631f"
+    },
+    {
+      "path": "assets/arena/island-green-c3.png",
+      "sha256": "1da2161753ee3fc8d8eeca3454a485fb70b45a1573eed334c6ba9575148dfc8e"
+    },
+    {
+      "path": "assets/arena/island-green-c4.png",
+      "sha256": "1f6c88f17b1cad8cefad71007cffa90306125add4ecc7581274511559d873ccc"
+    },
+    {
+      "path": "assets/arena/island-green-e1.png",
+      "sha256": "1e3a4b1ce404bf3c841ba3c5b1718ead7f4417e7e4d01d888d63b1e99541c8bc"
+    },
+    {
+      "path": "assets/arena/island-green-e2.png",
+      "sha256": "981b257a79f31f53ecb8a4bea5c4ff09dab49d18ba43d95b3cfe9460cb72bfb0"
+    },
+    {
+      "path": "assets/arena/island-green-n1.png",
+      "sha256": "d34151c90ddd989c52607a569bae331a894db89a03fed2fd9af2e821c0531bff"
+    },
+    {
+      "path": "assets/arena/island-green-n2.png",
+      "sha256": "949b7ac03ca1c5ec4b4411e782ab819a1f0b7958644d3508ecee91a3672556ee"
+    },
+    {
+      "path": "assets/arena/island-green-ne.png",
+      "sha256": "aac97293d430e249e7b42b02eb2c8a43ca456819745f09ada4c73d761c0a330f"
+    },
+    {
+      "path": "assets/arena/island-green-nw.png",
+      "sha256": "e8788a90fb490857c9384cd60f6c0e0ac909f4e2f30fe562a092efd12a4e488a"
+    },
+    {
+      "path": "assets/arena/island-green-s1.png",
+      "sha256": "653afa62c87561a6a7e0f3b9355d0067d7258811d4c680381187442b39495872"
+    },
+    {
+      "path": "assets/arena/island-green-s2.png",
+      "sha256": "ceea754b29052e68e8eb79579d7587aa94c7c0c471cf0160eb3f0d5539b22bf1"
+    },
+    {
+      "path": "assets/arena/island-green-se.png",
+      "sha256": "f900700586b35a29a413b62f67c0cc535e6b2605d078155b155be1218d4f90fb"
+    },
+    {
+      "path": "assets/arena/island-green-sw.png",
+      "sha256": "13cddf04975540a087d4d59eae61c127f394e08bd7ba9295bdbf48e6039f008b"
+    },
+    {
+      "path": "assets/arena/island-green-w1.png",
+      "sha256": "ae0bbc6a8c88c543905dca197d8af65104a079933c96e186158acad4f4b38a55"
+    },
+    {
+      "path": "assets/arena/island-green-w2.png",
+      "sha256": "70e9f65c9b17f92745714cdbb97f88110708fc85e83dabb47a5e11a821703ec9"
+    },
+    {
+      "path": "assets/arena/island-sand-c.png",
+      "sha256": "5bf4a81cf85dc5c9659358a5958b56cd22ab4145ca3b7384f3a800c29d3818f2"
+    },
+    {
+      "path": "assets/arena/island-sand-e.png",
+      "sha256": "f91add0deb37a1ba4a7c4b880871c627a54cb7cc8167cea312df856b143736a1"
+    },
+    {
+      "path": "assets/arena/island-sand-n.png",
+      "sha256": "0f1024f5307e467bc826f4e2accc3f2671b8e704bff8576b337f69b65c8b22bb"
+    },
+    {
+      "path": "assets/arena/island-sand-ne.png",
+      "sha256": "9b610f1b96b3a9c1c77b6fee329db76616c1d3a924dafc1a321b5239262fbc91"
+    },
+    {
+      "path": "assets/arena/island-sand-nw.png",
+      "sha256": "e844cdacf8c891528035d986881a14eb7f17b27ddbfcdcf1a97f4475da436654"
+    },
+    {
+      "path": "assets/arena/island-sand-s.png",
+      "sha256": "e87f28a7612a966540e602debfb745991ffad12957c1797a6e8a4ee6d413b3b2"
+    },
+    {
+      "path": "assets/arena/island-sand-se.png",
+      "sha256": "a2ba5b38e27bda1396f9ad630f8cbe33754d5e6c050789927b8294b437e0b02d"
+    },
+    {
+      "path": "assets/arena/island-sand-sw.png",
+      "sha256": "6a36136df27deb18464befc827e5843e82088550e20d359f447c70093fc64b7e"
+    },
+    {
+      "path": "assets/arena/island-sand-w.png",
+      "sha256": "2a45985c04bb2e8af7b6f7cae05869e64d013244d62093111f45f072541d6a4c"
+    },
+    {
+      "path": "assets/arena/muzzle-flash.png",
+      "sha256": "6d28c0fe6f2a16146ca132b393161b269857d75bfc6f6a357fbfb0212a266791"
+    },
+    {
+      "path": "assets/arena/palm.png",
+      "sha256": "3702d0705e6d59abae03e2d52d2d2c26038b19f24e8529963207da5dda7660d7"
+    },
+    {
+      "path": "assets/arena/player-ship-critical.png",
+      "sha256": "b8ce7f4e515114a0719e80601e08eacafd6856c60b3a1534afdec326d2641393"
+    },
+    {
+      "path": "assets/arena/player-ship-damaged.png",
+      "sha256": "36efae9f8d749de8527c2ee0732077a5ca2e939911379066ffe1e8f166449900"
+    },
+    {
+      "path": "assets/arena/player-ship.png",
+      "sha256": "f3e8b37e0a27c8a61a0b3818842c16172a51c0deb588e8707ed9a55bfeef82a4"
+    },
+    {
+      "path": "assets/arena/rock.png",
+      "sha256": "c063cfa9ed601f8affedd47d0188c68efb1a14e7b8de8bd4e64d806fb1690573"
+    },
+    {
+      "path": "assets/arena/shooter-ship-critical.png",
+      "sha256": "4f2b8ff5edfefad963605737fc03c2dddcdc3e4738876f0b3691fff524ce8526"
+    },
+    {
+      "path": "assets/arena/shooter-ship-damaged.png",
+      "sha256": "77c6db46f8daa77cbeef49df650bd3a07342a8a692eff5e9c76c9ce59f83ed82"
+    },
+    {
+      "path": "assets/arena/shooter-ship.png",
+      "sha256": "cd66fe1ac150945f67a242468bdba5f0b751a435834addd1e4caba1e8ed2bd08"
+    },
+    {
+      "path": "assets/arena/small-palm.png",
+      "sha256": "d16b17049f0d330a636eb71d4a0dd39074659a0b9dda50298bf9e77c0cce4103"
+    },
+    {
+      "path": "assets/arena/tower.png",
+      "sha256": "81cf5d3ef6e4aa401026f3e5a62f003d1d3f83261f80760bfafe43419b516e1c"
+    },
+    {
+      "path": "assets/arena/water.png",
+      "sha256": "0e434ec7d0032ed7fcd6177ed037fa8db2091766910e13209e08c4c211c16a77"
+    },
+    {
+      "path": "assets/BitmapFont-BnYDUrkw.js",
+      "sha256": "da6c55959c48b1973e3fb96bd816b02b7c07339776dc01aef6b4b18116f6a6e6"
+    },
+    {
+      "path": "assets/browser-ZuFGpRnk.js",
+      "sha256": "160a0de4397c5fab84c7697d2d9f3848af2771ab07730f2d34daff29393d7cf8"
+    },
+    {
+      "path": "assets/browserAll-Bs3EgUMA.js",
+      "sha256": "2bd5fcee06759402d089a06df28cf38714b8dfc961b4d865e37d1720e7532695"
+    },
+    {
+      "path": "assets/button_primary_hover-mSELEr7_.png",
+      "sha256": "204ac60ccc9fd4b7f5ff72e294477ad8069a42cbf7777c0a2a72180f2873be69"
+    },
+    {
+      "path": "assets/button_primary_normal-DqzfnljP.png",
+      "sha256": "3713b7cb9740daa7617e981dc90f873ea8761acf5b94d7151ff8795bd2c3c48f"
+    },
+    {
+      "path": "assets/button_primary_pressed-CL7I2ROY.png",
+      "sha256": "b84a7ebcacd2e7b74158226f9209544f7900089cd16ef1dec57a309a2fe9a7c7"
+    },
+    {
+      "path": "assets/button_round_normal-QF14w93V.png",
+      "sha256": "c7967b43638e72597dc561313f25234e9bdbddb8a6e98e6e851869c8e63c70d7"
+    },
+    {
+      "path": "assets/button_round_pressed-CySV73CX.png",
+      "sha256": "2183845b1ed38f44d2f53788ab48ab7dd2b9c81fac58cfa2ee84331c80648a30"
+    },
+    {
+      "path": "assets/button_secondary_normal-CMn5yKy_.png",
+      "sha256": "4a24823ef66120b721c364778f229996da9111d074c02b5460da86805384794e"
+    },
+    {
+      "path": "assets/cannon_broadside-DHz2veVv.wav",
+      "sha256": "4a9f31e74c07758b30e548668e2a688176c15a20d5df52f05f4566f963ab8ea6"
+    },
+    {
+      "path": "assets/cannon_fire_1-BxCtBQ6Y.wav",
+      "sha256": "14280781c2154793c1904a9c0801bb87ab4492ffaebf535b547afb78636cacfe"
+    },
+    {
+      "path": "assets/CanvasPool-aGZ3ZsTl.js",
+      "sha256": "f7cd0f219f4ef36491bb10caffdf37d5c257f7543d06f20848ef87a435fe5c97"
+    },
+    {
+      "path": "assets/CanvasRenderer-BoUDROmg.js",
+      "sha256": "af50b49f84f489f425e22793c3f85a5c506bac10ef025f91d617e8dfc366d4b7"
+    },
+    {
+      "path": "assets/counter_panel-Dv2AWVjs.png",
+      "sha256": "2d3184e11edce8ee287ef1889e7bdbf80a8c83c545d84c2c42253df140e24e13"
+    },
+    {
+      "path": "assets/Filter-CTr2QmFP.js",
+      "sha256": "7c0c9b7e2b7d2b3f7b647d02e119ef87b10e44d9330e4079b6f762e60ccb0a49"
+    },
+    {
+      "path": "assets/game_start-BC7A7XjW.wav",
+      "sha256": "3c70683573756574d6b0d5826fc7ddfc67b32d1289f54dabc1e3580e9fa8b51d"
+    },
+    {
+      "path": "assets/getTexelRangeRects-CMMT7nAu.js",
+      "sha256": "b714aa7070e153ff0e4a6fd0f024be8c4572cbef0339cc568393f1f99091c4b4"
+    },
+    {
+      "path": "assets/icon_fire_left-ChqGJwyO.png",
+      "sha256": "9908f781ff7cd9522bdf45c72bf836710832fb48896a21630febdae10701bda4"
+    },
+    {
+      "path": "assets/icon_fire_right-BrvzlOIE.png",
+      "sha256": "8ef79a7fc831d7aab6bce446b12ad8d92da582eb6fc92585203745e72ab50250"
+    },
+    {
+      "path": "assets/icon_time-t2dZbWzv.png",
+      "sha256": "4b07ded519593b30cfb2028c4da3973a8de86ee99a96a678e5fe871662c7c2b0"
+    },
+    {
+      "path": "assets/index-BXJM8k2Z.css",
+      "sha256": "7e4eb054184bb02e83205535a05f98288952f83b2d6baa27ebbedc0712139f3d"
+    },
+    {
+      "path": "assets/index-DLZOsqi0.js",
+      "sha256": "fdddfbdc4d311ac55ea92541a26a698cd2bd37551fda451dc6e0e05bebb1e9c1"
+    },
+    {
+      "path": "assets/init-BEDqdIg3.js",
+      "sha256": "b0fd0a568a02de53efad02df1bf3a985b66c58fe36767d33caf4491a185ec5ff"
+    },
+    {
+      "path": "assets/mount-arena-BVFf6PIa.js",
+      "sha256": "40261fb878d2675d411ceb9672448f5191075575d0ed01188341fc671539cedc"
+    },
+    {
+      "path": "assets/panel_menu-BgaXLX7V.png",
+      "sha256": "0f39f540b068f50a2bab11d832993367429591cf9ec0acc65f85034742977a7c"
+    },
+    {
+      "path": "assets/RenderTargetSystem-d3A8uoPo.js",
+      "sha256": "5275221627909184d0e9e9c999ff601a540373f8ecf62fa3458d7e542d75abbf"
+    },
+    {
+      "path": "assets/ship_explosion_1-Bwx9VfIk.wav",
+      "sha256": "80b070cae59bac6358c47247692ecd29b8a33efcf399041c59d202cc81008334"
+    },
+    {
+      "path": "assets/ship_wood_hit_1-o3yARAo0.wav",
+      "sha256": "7d85e5191019720cdc30b91264b33e6957524373416d09531168f7c6fe6befdd"
+    },
+    {
+      "path": "assets/title_pirate_battle-DPe2uuAC.png",
+      "sha256": "dae6c1f7c35f13479d32a2bc6a68e460da2a4b789be2dd809644ebd7e80a2782"
+    },
+    {
+      "path": "assets/WebGLRenderer-Boj0qDFr.js",
+      "sha256": "87c0e98788768bf432694ddc0ef71f310e08fdcfb4bd25ad30aa8dc62f61cf86"
+    },
+    {
+      "path": "assets/WebGPURenderer-DnDsM4ts.js",
+      "sha256": "293d0341aecb64d47a8ceed6c87636bcb6eae732ad736ba7fd5b21778ad1f26e"
+    },
+    {
+      "path": "assets/webworkerAll-BN82r-_d.js",
+      "sha256": "0490a26e2ee82e3cfaff2aa087acdbd9d5fd40a3906d6bb0ff83fbd084810c3c"
+    },
+    {
+      "path": "index.html",
+      "sha256": "0a8c8e5d89e16766fe2865e03146acabacb8daaac58b91d886ecd39c0ce58a93"
+    },
+    {
+      "path": "mockServiceWorker.js",
+      "sha256": "26171599d94d5445297303f3a1f1cedec26835ea3d0057dcfa92ec520cb35cca"
+    }
+  ],
+  "differences": []
+}

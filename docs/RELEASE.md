@@ -23,6 +23,8 @@ The package supplies no separate license or attribution notice. The inventory cr
 
 ## Hosting
 
+The repository and the Vercel demo are public. The applicable terms for the supplied art and audio still need confirmation from the challenge owner. [Source repository](https://github.com/EdNatan21/pirate-battle) · [Public demo](https://pirate-battle-olive.vercel.app/).
+
 | Platform | Setup and trade-off |
 | --- | --- |
 | **Vercel Hobby** | Recommended for a personal, non-commercial evaluation demo. The challenge recommends Vercel. Use the Vite preset at the root, `npm ci`, `npm run build`, and `dist` as the output. The production URL has managed HTTPS. [Vite setup](https://vercel.com/docs/frameworks/frontend/vite) · [Hobby eligibility](https://vercel.com/docs/plans/hobby) · [HTTPS](https://vercel.com/docs/plans). |
@@ -36,8 +38,8 @@ The app has one entry page. The arena, bundled media, API request prefix and `mo
 | Requirements | Remaining decision or check | Responsible party |
 | --- | --- | --- |
 | REQ-060 | Confirm permission and attribution for the exact art and audio served by the public build. Confirm source delivery visibility and any permitted redistribution of original files. These decisions determine which files can be shared. | The challenge owner supplies the terms. The project owner confirms the delivery scope. |
-| REQ-073 | Authorize the delivery revision, decide how to share the repository, and verify the actual clean checkout and build hash. | The project owner authorizes the revision and channel. The release operator verifies the checkout. |
-| REQ-059 and REQ-074 | Authorize publication, then verify the live HTTPS URL, worker scope, read and write flows, result recovery and availability during evaluation. | The project owner authorizes publication. The release operator runs the public checks. |
+| REQ-073 | The public clone passed locked installation, typecheck, lint and build. [Checkout evidence](evidence/phase-08-4.md#clean-checkout). | The project owner authorizes submission to the evaluator. |
+| REQ-059 and REQ-074 | The live HTTPS URL, worker scope, API reads and writes and recovery passed. Keep the demo available throughout evaluation. [Public release evidence](evidence/phase-08-4.md). | The project owner maintains the deployment. |
 | REQ-001 | Locate dated evidence that the original estimate reached the evaluator before implementation. The estimate and assumptions are already recorded locally. | The project owner or evaluator can supply the original record. |
 
 ## Authorized release procedure
